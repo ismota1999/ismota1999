@@ -1,55 +1,96 @@
 
 # Hi, I'm Iuri Mota 👋
 
-Software Developer with over 5 years of professional experience in Android development, particularly within the banking, investment and insurance industries.
+Software Developer with over 5 years of professional experience in Android development within the banking, investment and insurance industries.
 
-Currently expanding my expertise in QA Automation, combining my software development background with a strong interest in software quality, automated testing and continuous integration.
+Currently focusing on QA Automation and Software Testing, combining my development experience with automated testing, software quality and continuous integration.
 
 ## 💻 Technical Skills
 
 **Programming Languages**
-- Java | Kotlin | Python | TypeScript
+- Java | Kotlin | TypeScript | Python
+
+**QA & Test Automation**
+- Playwright | Postman | Newman
+- Page Object Model (POM)
+- End-to-End Testing | API Testing
+- Cross-Browser Testing | API Mocking
+- Test Case Design | Bug Reporting
+- Functional & Regression Testing
 
 **Android Development**
 - Android SDK | Jetpack Compose
 - MVVM | MVP | StateFlow
 - Retrofit | Room
-
-**QA & Test Automation**
-- Playwright | Postman | Newman
-- API Testing | Functional Testing
-- Test Case Design | Bug Reporting
-- Regression Testing
+- Unit Testing
 
 **Tools & Practices**
 - Git | GitHub | Jenkins
-- CI/CD | REST APIs | Agile
+- GitHub Actions | CI/CD
+- REST APIs | Agile
 
 ## 🚀 Featured Projects
 
-### QA API Automation
-Automated API testing suite covering authentication, products and shopping cart functionality, with 21 automated assertions and Newman CLI execution.
+### 🎭 Playwright Test Automation
+A web test automation framework built with Playwright and TypeScript.
+
+- Page Object Model architecture
+- Reusable fixtures and test hooks
+- Data-driven testing
+- Authentication and inventory testing
+- API mocking and network interception
+- Cross-browser testing
+- HTML reporting and CI integration
+
+[View Repository](https://github.com/ismota1999/qa-playwright-automation)
+
+### 🧪 QA API Automation
+Automated API testing suite using Postman and Newman.
+
+- Authentication, products and shopping cart testing
+- Positive and negative test scenarios
+- Dynamic variables and token management
+- 8 API requests and 21 automated assertions
+- Command-line test execution
 
 [View Repository](https://github.com/ismota1999/qa-api-automation)
 
-### EmojiBliss
-Native Android application built with Jetpack Compose, MVVM, REST API integration, local caching and offline support.
+### 💰 ClearSpend
+A personal finance Android application focused on modern Android development, clean architecture and software quality.
+
+- Kotlin and Jetpack Compose
+- MVVM architecture
+- StateFlow and reactive UI
+- Repository pattern
+- State management
+- Unit testing
+
+### 😊 EmojiBliss
+A native Android application for discovering and browsing emojis through the GitHub API.
+
+- Jetpack Compose and Kotlin
+- MVVM and StateFlow
+- Retrofit API integration
+- Room database and offline support
+- Local caching of over 1,900 emojis
 
 [View Repository](https://github.com/ismota1999/EmojiBlissChallenge)
 
-## 📚 Currently Learning
+## 📚 Currently Expanding My Expertise
 
 - Advanced Test Automation
-- Playwright & TypeScript
-- REST Assured & JUnit
+- REST Assured & JUnit 5
+- SQL and Database Testing
+- Selenium WebDriver
+- Appium Mobile Automation
 - ISTQB Foundation Level
-- Automated Testing in CI/CD Pipelines
 
 ## 🌍 About Me
 
-- Portuguese native speaker and fluent in English
-- Passionate about technology, automation and software quality
-- Open to opportunities in Software Development and QA Automation
+- Portuguese native speaker
+- Fluent in English, Basic in German
+- Passionate about software development, automation and software quality
+- Open to opportunities in QA Automation and Software Development
 
 ## 📫 Connect with Me
 
