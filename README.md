@@ -31,6 +31,13 @@ Currently focusing on QA Automation and Software Testing, combining my developme
 
 ## 🚀 Featured Projects
 
+### 📊 [MarginWatch](https://github.com/ismota1999/ismota1999/blob/main/MarginWatch/README.md)
+Compare supplier price lists, flag uncertain product matches and see how a change in unit cost affects monthly spending and gross margin.
+
+The demo compares 50 products from two fictional suppliers and includes downloadable Excel, PDF and CSV reports.
+
+[View the demo and sample reports](https://github.com/ismota1999/ismota1999/blob/main/MarginWatch/README.md)
+
 ### 🎭 Playwright Test Automation
 A web test automation framework built with Playwright and TypeScript.
 
