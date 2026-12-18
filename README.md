@@ -31,57 +31,35 @@ Currently focusing on QA Automation and Software Testing, combining my developme
 
 ## 🚀 Featured Projects
 
-### 📊 [MarginWatch](https://github.com/ismota1999/MarginWatch)
-Compare supplier price lists, flag uncertain product matches and see how a change in unit cost affects monthly spending and gross margin.
+### 📊 [MarginWatch | Supplier price and margin analysis](https://github.com/ismota1999/MarginWatch)
 
-The demo compares 50 products from two fictional suppliers and includes downloadable Excel, PDF and CSV reports.
+MarginWatch compares unit costs and gross margins across supplier price lists. In the 50-product demo, the buyer orders enough cotton totes that a **5% price increase costs €313.50 per month**. A 19% increase on barcode labels adds just €113.30.
 
-[View the demo and sample reports](https://github.com/ismota1999/MarginWatch)
+[21-second demo (MP4)](https://github.com/ismota1999/MarginWatch/blob/main/media/MarginWatch.mp4?raw=true) · [Sample report (PDF)](https://github.com/ismota1999/MarginWatch/blob/main/Reports/Report.pdf) · [Excel workbook](https://github.com/ismota1999/MarginWatch/blob/main/Reports/Report.xlsx?raw=true)
 
-### 🎭 Playwright Test Automation
-A web test automation framework built with Playwright and TypeScript.
+### 🎭 [StoreGuard | Browser testing for online stores](https://github.com/ismota1999/qa-playwright-automation)
 
-- Page Object Model architecture
-- Reusable fixtures and test hooks
-- Data-driven testing
-- Authentication and inventory testing
-- API mocking and network interception
-- Cross-browser testing
-- HTML reporting and CI integration
+I used **Playwright and TypeScript** to automate 16 scenarios covering sign-in, cart counts and mocked API responses. The demo shows a staged bug where the subtotal updates but the cart icon still reads zero.
 
-[View Repository](https://github.com/ismota1999/qa-playwright-automation)
+[Cart demo (MP4)](https://github.com/ismota1999/qa-playwright-automation/blob/main/docs/portfolio/Playwright-Demo.mp4?raw=true) · [Case study (PDF)](https://github.com/ismota1999/qa-playwright-automation/blob/main/docs/portfolio/Playwright.pdf) · [Cart tests](https://github.com/ismota1999/qa-playwright-automation/blob/main/tests/inventory.spec.ts)
 
-### 🧪 QA API Automation
-Automated API testing suite using Postman and Newman.
+### 🧪 [QA API Automation — E-commerce Test Suite](https://github.com/ismota1999/qa-api-automation)
 
-- Authentication, products and shopping cart testing
-- Positive and negative test scenarios
-- Dynamic variables and token management
-- 8 API requests and 21 automated assertions
-- Command-line test execution
+This **Postman and Newman** suite checks authentication, product data and shopping carts across 8 requests and 21 assertions. It recalculates cart totals from individual items to catch pricing errors even when the API returns `200 OK`.
 
-[View Repository](https://github.com/ismota1999/qa-api-automation)
+[Pricing error demo (MP4)](https://github.com/ismota1999/qa-api-automation/blob/main/docs/portfolio/API-Tests-Demo.mp4?raw=true) · [Case study (PDF)](https://github.com/ismota1999/qa-api-automation/blob/main/docs/portfolio/API-Tests.pdf) · [Postman collection](https://github.com/ismota1999/qa-api-automation/blob/main/collections/ecommerce.postman_collection.json)
 
-### 💰 ClearSpend
-A personal finance Android application focused on modern Android development, clean architecture and software quality.
+### 💰 [ClearSpend | Personal finance on Android](https://github.com/ismota1999/ClearSpend)
 
-- Kotlin and Jetpack Compose
-- MVVM architecture
-- StateFlow and reactive UI
-- Repository pattern
-- State management
-- Unit testing
+I built a **Kotlin and Jetpack Compose** dashboard that lets users review recent transactions while keeping their balance hidden. Three unit tests cover hiding the balance, revealing it again and preserving transaction data. A separate web prototype explores category budgets.
 
-### 😊 EmojiBliss
-A native Android application for discovering and browsing emojis through the GitHub API.
+[Budget prototype (MP4)](https://github.com/ismota1999/ClearSpend/blob/main/docs/portfolio/ClearSpend-Demo.mp4?raw=true) · [Case study (PDF)](https://github.com/ismota1999/ClearSpend/blob/main/docs/portfolio/ClearSpend.pdf) · [Unit tests](https://github.com/ismota1999/ClearSpend/blob/main/app/src/test/java/com/example/clearspend/DashboardViewModelTest.kt)
 
-- Jetpack Compose and Kotlin
-- MVVM and StateFlow
-- Retrofit API integration
-- Room database and offline support
-- Local caching of over 1,900 emojis
+### 😊 [EmojiBliss | GitHub emojis and avatars on Android](https://github.com/ismota1999/EmojiBlissChallenge)
 
-[View Repository](https://github.com/ismota1999/EmojiBlissChallenge)
+Browse GitHub emojis and look up avatars by username in a **Jetpack Compose** app. It checks a local **Room** database before requesting missing data through **Retrofit**, so repeat lookups avoid unnecessary API calls.
+
+[Emoji cache](https://github.com/ismota1999/EmojiBlissChallenge/blob/master/app/src/main/java/com/example/emojiblisschallenge/data/EmojiRepository.kt) · [Avatar lookup](https://github.com/ismota1999/EmojiBlissChallenge/blob/master/app/src/main/java/com/example/emojiblisschallenge/data/AvatarRepository.kt)
 
 ## 📚 Currently Expanding My Expertise
 
